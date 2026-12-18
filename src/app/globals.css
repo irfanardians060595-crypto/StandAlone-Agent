@@ -1551,5 +1551,53 @@ body { background: #050505; }
 
 }
 
+/* =========================================
+
+   STANDALONE AGENT — SINGLE CA DISPLAY
+
+   ========================================= */
+
+.sa-nav-actions > div:first-child {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+}
+
+.sa-nav-actions > div:first-child > a,
+
+.sa-nav-actions > div:first-child > span {
+
+  white-space: nowrap;
+
+}
+
+/* Mobile CA layout */
+
+@media (max-width: 560px) {
+
+  .sa-nav-actions > div:first-child {
+
+    flex-wrap: nowrap;
+
+    min-width: 0;
+
+  }
+
+  .sa-nav-actions > div:first-child > a,
+
+  .sa-nav-actions > div:first-child > span {
+
+    max-width: 145px;
+
+    overflow: hidden;
+
+  }
+
+}
+
 
 
