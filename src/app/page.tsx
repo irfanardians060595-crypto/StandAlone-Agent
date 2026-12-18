@@ -79,83 +79,382 @@ export default function Home() {
         </nav>
       </header>
 
-<div className="sa-hero-copy">
+      <section className="sa-hero">
 
-  <div className="sa-eyebrow">
+        <div className="sa-hero-copy">
 
-    <span className="sa-eyebrow-icon">
+          <div className="sa-eyebrow">
 
-      <Sparkles size={14} />
+            <span className="sa-eyebrow-icon">
 
-    </span>
+              <Sparkles size={14} />
 
-    A more personal way to work with AI
+            </span>
 
-    <span className="sa-eyebrow-line" />
+            A more personal way to work with AI
 
-  </div>
+            <span className="sa-eyebrow-line" />
 
-  <h1>
+          </div>
 
-    Research and<br />
+          <h1>
 
-    <span>Screening with</span><br />
+            Research and<br />
 
-    StandAlone.
+            <span>Screening with</span><br />
 
-  </h1>
+            StandAlone.
 
-          <p className="sa-hero-description">A thoughtful AI workspace built for ideas that go somewhere. Talk things through, bring in files, use tools, and keep the work moving.</p>
+          </h1>
+
+          <p className="sa-hero-description">
+
+            A thoughtful AI workspace built for ideas that go somewhere.
+
+            Talk things through, bring in files, use tools, and keep the work moving.
+
+          </p>
+
           <div className="sa-hero-actions">
-            <Link href="/chat" className="sa-primary-button">Enter your workspace <ArrowRight size={17} /></Link>
-            <a href="#features" className="sa-secondary-button">Explore capabilities <ArrowDownRight size={17} /></a>
+
+            <Link href="/chat" className="sa-primary-button">
+
+              Enter your workspace <ArrowRight size={17} />
+
+            </Link>
+
+            <a href="#features" className="sa-secondary-button">
+
+              Explore capabilities <ArrowDownRight size={17} />
+
+            </a>
+
           </div>
+
           <div className="sa-proof-row">
-            <div className="sa-proof-icon-stack"><span><Bot size={15} /></span><span><Zap size={14} /></span><span><ShieldCheck size={14} /></span></div>
-            <p><strong>Your models. Your context.</strong><br /><span>Built to run with your own provider setup.</span></p>
+
+            <div className="sa-proof-icon-stack">
+
+              <span><Bot size={15} /></span>
+
+              <span><Zap size={14} /></span>
+
+              <span><ShieldCheck size={14} /></span>
+
+            </div>
+
+            <p>
+
+              <strong>Your models. Your context.</strong>
+
+              <br />
+
+              <span>Built to run with your own provider setup.</span>
+
+            </p>
+
           </div>
+
         </div>
 
-        <div className="sa-product-stage" aria-label="StandAlone Agent workspace preview">
+        <div
+
+          className="sa-product-stage"
+
+          aria-label="StandAlone Agent workspace preview"
+
+        >
+
           <div className="sa-stage-glow" />
+
           <div className="sa-window">
+
             <div className="sa-window-topbar">
-              <div className="sa-window-controls"><i /><i /><i /></div>
-              <div className="sa-window-title"><StandAloneLogo size={20} className="sa-preview-logo" /> StandAlone Agent</div>
-              <div className="sa-window-top-right"><span className="sa-live-dot" /> LOCAL</div>
-            </div>
-            <div className="sa-window-body">
-              <aside className="sa-preview-sidebar">
-                <div className="sa-preview-new"><Plus size={14} /> New conversation <kbd>⌘ K</kbd></div>
-                <div className="sa-preview-label">YOUR SPACE</div>
-                <div className="sa-preview-menu active"><MessageSquare size={14} /> Chat workspace</div>
-                <div className="sa-preview-menu"><Search size={14} /> Explore ideas</div>
-                <div className="sa-preview-menu"><FileText size={14} /> Files & notes</div>
-                <div className="sa-preview-bottom"><div className="sa-avatar">SA</div><div><strong>Private workspace</strong><span>Personal setup</span></div><ChevronDown size={13} /></div>
-              </aside>
-              <div className="sa-preview-chat">
-                <div className="sa-chat-heading"><div><span className="sa-kicker">WORKSPACE / SESSION 01</span><h3>Let&apos;s make progress.</h3></div><button aria-label="More options" className="sa-ghost-dots">···</button></div>
-                <div className="sa-date-label">TODAY · 9:41 AM</div>
-                <div className="sa-user-bubble">Help me turn a rough idea into a clear plan.</div>
-                <div className="sa-agent-reply">
-                  <div className="sa-agent-avatar"><Sparkles size={16} /></div>
-                  <div className="sa-agent-content"><strong>StandAlone</strong><p>Absolutely. We can shape it into a few useful steps, then refine each one as we go.</p>
-                    <div className="sa-plan-card"><div className="sa-plan-head"><span><Workflow size={13} /> Proposed approach</span><span className="sa-plan-status">READY</span></div>
-                      <div className="sa-plan-step"><span className="sa-step-check"><Check size={10} /></span><span>Clarify the outcome</span><small>01</small></div>
-                      <div className="sa-plan-step"><span className="sa-step-check"><Check size={10} /></span><span>Gather useful context</span><small>02</small></div>
-                      <div className="sa-plan-step"><span className="sa-step-number">3</span><span>Build and review</span><small>NEXT</small></div>
-                    </div>
-                    <div className="sa-tool-row"><span><Globe size={12} /> Web search</span><span><Paperclip size={12} /> File aware</span><span><Activity size={12} /> Tool ready</span></div>
-                  </div>
-                </div>
-                <div className="sa-preview-composer"><span>Message your assistant…</span><div><span className="sa-composer-plus"><Plus size={13} /></span><span className="sa-composer-model">Model <ChevronDown size={11} /></span><span className="sa-send-button"><ArrowRight size={14} /></span></div></div>
-                <div className="sa-preview-note"><CircleDot size={10} /> Illustrative interface preview · features depend on your configuration</div>
+
+              <div className="sa-window-controls">
+
+                <i />
+
+                <i />
+
+                <i />
+
               </div>
+
+              <div className="sa-window-title">
+
+                <StandAloneLogo size={20} className="sa-preview-logo" />
+
+                StandAlone Agent
+
+              </div>
+
+              <div className="sa-window-top-right">
+
+                <span className="sa-live-dot" /> LOCAL
+
+              </div>
+
             </div>
+
+            <div className="sa-window-body">
+
+              <aside className="sa-preview-sidebar">
+
+                <div className="sa-preview-new">
+
+                  <Plus size={14} /> New conversation <kbd>⌘ K</kbd>
+
+                </div>
+
+                <div className="sa-preview-label">YOUR SPACE</div>
+
+                <div className="sa-preview-menu active">
+
+                  <MessageSquare size={14} /> Chat workspace
+
+                </div>
+
+                <div className="sa-preview-menu">
+
+                  <Search size={14} /> Explore ideas
+
+                </div>
+
+                <div className="sa-preview-menu">
+
+                  <FileText size={14} /> Files & notes
+
+                </div>
+
+                <div className="sa-preview-bottom">
+
+                  <div className="sa-avatar">SA</div>
+
+                  <div>
+
+                    <strong>Private workspace</strong>
+
+                    <span>Personal setup</span>
+
+                  </div>
+
+                  <ChevronDown size={13} />
+
+                </div>
+
+              </aside>
+
+              <div className="sa-preview-chat">
+
+                <div className="sa-chat-heading">
+
+                  <div>
+
+                    <span className="sa-kicker">WORKSPACE / SESSION 01</span>
+
+                    <h3>Let&apos;s make progress.</h3>
+
+                  </div>
+
+                  <button
+
+                    aria-label="More options"
+
+                    className="sa-ghost-dots"
+
+                  >
+
+                    ···
+
+                  </button>
+
+                </div>
+
+                <div className="sa-date-label">TODAY · 9:41 AM</div>
+
+                <div className="sa-user-bubble">
+
+                  Help me turn a rough idea into a clear plan.
+
+                </div>
+
+                <div className="sa-agent-reply">
+
+                  <div className="sa-agent-avatar">
+
+                    <Sparkles size={16} />
+
+                  </div>
+
+                  <div className="sa-agent-content">
+
+                    <strong>StandAlone</strong>
+
+                    <p>
+
+                      Absolutely. We can shape it into a few useful steps,
+
+                      then refine each one as we go.
+
+                    </p>
+
+                    <div className="sa-plan-card">
+
+                      <div className="sa-plan-head">
+
+                        <span>
+
+                          <Workflow size={13} /> Proposed approach
+
+                        </span>
+
+                        <span className="sa-plan-status">READY</span>
+
+                      </div>
+
+                      <div className="sa-plan-step">
+
+                        <span className="sa-step-check">
+
+                          <Check size={10} />
+
+                        </span>
+
+                        <span>Clarify the outcome</span>
+
+                        <small>01</small>
+
+                      </div>
+
+                      <div className="sa-plan-step">
+
+                        <span className="sa-step-check">
+
+                          <Check size={10} />
+
+                        </span>
+
+                        <span>Gather useful context</span>
+
+                        <small>02</small>
+
+                      </div>
+
+                      <div className="sa-plan-step">
+
+                        <span className="sa-step-number">3</span>
+
+                        <span>Build and review</span>
+
+                        <small>NEXT</small>
+
+                      </div>
+
+                    </div>
+
+                    <div className="sa-tool-row">
+
+                      <span><Globe size={12} /> Web search</span>
+
+                      <span><Paperclip size={12} /> File aware</span>
+
+                      <span><Activity size={12} /> Tool ready</span>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+                <div className="sa-preview-composer">
+
+                  <span>Message your assistant…</span>
+
+                  <div>
+
+                    <span className="sa-composer-plus">
+
+                      <Plus size={13} />
+
+                    </span>
+
+                    <span className="sa-composer-model">
+
+                      Model <ChevronDown size={11} />
+
+                    </span>
+
+                    <span className="sa-send-button">
+
+                      <ArrowRight size={14} />
+
+                    </span>
+
+                  </div>
+
+                </div>
+
+                <div className="sa-preview-note">
+
+                  <CircleDot size={10} />
+
+                  Illustrative interface preview · features depend on your configuration
+
+                </div>
+
+              </div>
+
+            </div>
+
           </div>
-          <div className="sa-float-card sa-float-top"><span className="sa-float-icon purple"><Zap size={15} /></span><div><strong>Tool calling</strong><small>Ready when needed</small></div><span className="sa-float-check"><Check size={12} /></span></div>
-          <div className="sa-float-card sa-float-bottom"><span className="sa-float-icon orange"><Layers3 size={15} /></span><div><strong>Your AI stack</strong><small>Provider-flexible</small></div><span className="sa-float-spark">✳</span></div>
+
+          <div className="sa-float-card sa-float-top">
+
+            <span className="sa-float-icon purple">
+
+              <Zap size={15} />
+
+            </span>
+
+            <div>
+
+              <strong>Tool calling</strong>
+
+              <small>Ready when needed</small>
+
+            </div>
+
+            <span className="sa-float-check">
+
+              <Check size={12} />
+
+            </span>
+
+          </div>
+
+          <div className="sa-float-card sa-float-bottom">
+
+            <span className="sa-float-icon orange">
+
+              <Layers3 size={15} />
+
+            </span>
+
+            <div>
+
+              <strong>Your AI stack</strong>
+
+              <small>Provider-flexible</small>
+
+            </div>
+
+            <span className="sa-float-spark">✳</span>
+
+          </div>
+
         </div>
+
       </section>
 
       <section className="sa-motion-ticker" aria-label="StandAlone Agent capabilities ticker">
