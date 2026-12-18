@@ -79,18 +79,31 @@ export default function Home() {
         </nav>
       </header>
 
-      <section className="sa-hero">
-        <div className="sa-hero-copy">
-          <div className="sa-eyebrow"><span className="sa-eyebrow-icon"><Sparkles size={14} /></span> A more personal way to work with AI <span className="sa-eyebrow-line" /></
-<h1>
+<div className="sa-hero-copy">
 
-  Research and<br />
+  <div className="sa-eyebrow">
 
-  <span>Screening with</span><br />
+    <span className="sa-eyebrow-icon">
 
-  StandAlone.
+      <Sparkles size={14} />
 
-</h1>
+    </span>
+
+    A more personal way to work with AI
+
+    <span className="sa-eyebrow-line" />
+
+  </div>
+
+  <h1>
+
+    Research and<br />
+
+    <span>Screening with</span><br />
+
+    StandAlone.
+
+  </h1>
 
           <p className="sa-hero-description">A thoughtful AI workspace built for ideas that go somewhere. Talk things through, bring in files, use tools, and keep the work moving.</p>
           <div className="sa-hero-actions">
