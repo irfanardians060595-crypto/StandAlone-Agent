@@ -81,54 +81,17 @@ export default function Home() {
 
       <section className="sa-hero">
         <div className="sa-hero-copy">
-          <div className="sa-eyebrow"><span className="sa-eyebrow-icon"><Sparkles size={14} /></span> A more personal way to work with AI <span className="sa-eyebrow-line" /></div>
-          </* =========================================
+          <div className="sa-eyebrow"><span className="sa-eyebrow-icon"><Sparkles size={14} /></span> A more personal way to work with AI <span className="sa-eyebrow-line" /></
+<h1>
 
-   STANDALONE AGENT — SINGLE CA DISPLAY
+  Research and<br />
 
-   ========================================= */
+  <span>Screening with</span><br />
 
-.sa-nav-actions > div:first-child {
+  StandAlone.
 
-  display: flex;
+</h1>
 
-  align-items: center;
-
-  gap: 7px;
-
-}
-
-.sa-nav-actions > div:first-child > a,
-
-.sa-nav-actions > div:first-child > span {
-
-  white-space: nowrap;
-
-}
-
-/* Mobile CA layout */
-
-@media (max-width: 560px) {
-
-  .sa-nav-actions > div:first-child {
-
-    flex-wrap: nowrap;
-
-    min-width: 0;
-
-  }
-
-  .sa-nav-actions > div:first-child > a,
-
-  .sa-nav-actions > div:first-child > span {
-
-    max-width: 145px;
-
-    overflow: hidden;
-
-  }
-
-}
           <p className="sa-hero-description">A thoughtful AI workspace built for ideas that go somewhere. Talk things through, bring in files, use tools, and keep the work moving.</p>
           <div className="sa-hero-actions">
             <Link href="/chat" className="sa-primary-button">Enter your workspace <ArrowRight size={17} /></Link>
