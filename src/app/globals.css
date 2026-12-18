@@ -1318,3 +1318,238 @@ body { background: #050505; }
 @media (max-width: 1100px) { .sa-chain-info { margin-left: 24px; margin-right: 24px; } }
 @media (max-width: 820px) { .sa-chain-info { padding-bottom: 70px; } .sa-chain-info-heading { grid-template-columns: 1fr; gap: 16px; } .sa-chain-info-intro { max-width: 600px; } .sa-chain-info-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .sa-chain-info-footnote { align-items: flex-start; flex-wrap: wrap; } .sa-chain-info-footer-cta { margin-left: 26px; } }
 @media (max-width: 560px) { .sa-chain-info { margin-left: 16px; margin-right: 16px; padding-bottom: 58px; } .sa-chain-info-heading h2 { font-size: 36px; } .sa-chain-info-grid { grid-template-columns: 1fr; gap: 10px; } .sa-chain-info-card { min-height: 0; padding: 18px; } .sa-chain-info-card-top { margin-bottom: 14px; } .sa-chain-info-footnote { padding: 14px; } .sa-chain-info-footer-cta { margin-left: 26px; } }
+
+/* =====================================================
+
+   STANDALONE AGENT — MOBILE NAVIGATION FIX V2
+
+   Desktop layout remains unchanged.
+
+   ===================================================== */
+
+@media (max-width: 560px) {
+
+  /* Header layout */
+
+  .sa-nav {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px 14px;
+
+    width: 100%;
+
+  }
+
+  /* Brand row */
+
+  .sa-nav > .sa-brand {
+
+    flex: 1 1 100%;
+
+    min-width: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+  }
+
+  .sa-nav-logo {
+
+    width: 34px !important;
+
+    height: 34px !important;
+
+    flex-shrink: 0;
+
+  }
+
+  .sa-brand-name {
+
+    font-size: 14px;
+
+    white-space: nowrap;
+
+  }
+
+  /* Hide desktop navigation links */
+
+  .sa-nav-links {
+
+    display: none !important;
+
+  }
+
+  /* Action row */
+
+  .sa-nav-actions {
+
+    display: flex !important;
+
+    flex: 1 1 100%;
+
+    width: 100%;
+
+    min-width: 0;
+
+    margin: 0 !important;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 8px;
+
+  }
+
+  /* X and CA buttons */
+
+  .sa-nav-actions > div:first-child {
+
+    display: flex;
+
+    flex: 1 1 auto;
+
+    min-width: 0;
+
+    align-items: center;
+
+    gap: 6px;
+
+  }
+
+  .sa-nav-actions > div:first-child > a,
+
+  .sa-nav-actions > div:first-child > span {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    min-width: 0;
+
+    max-width: 50%;
+
+    padding: 8px 9px;
+
+    font-size: 10px;
+
+    gap: 5px;
+
+    white-space: nowrap;
+
+  }
+
+  /* Prevent long CA text from breaking layout */
+
+  .sa-nav-actions > div:first-child > a span:nth-child(2),
+
+  .sa-nav-actions > div:first-child > span span:nth-child(2) {
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+
+  }
+
+  /* Hide Explore Robinhood on mobile */
+
+  .sa-nav-chain-cta {
+
+    display: none !important;
+
+  }
+
+  /* Workspace button */
+
+  .sa-nav-cta {
+
+    display: inline-flex;
+
+    flex-shrink: 0;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 9px 11px;
+
+    font-size: 10px;
+
+    white-space: nowrap;
+
+  }
+
+  /* Hero spacing */
+
+  .sa-hero {
+
+    padding-top: 38px;
+
+  }
+
+  /* Prevent horizontal overflow */
+
+  .sa-site {
+
+    overflow-x: clip;
+
+    max-width: 100%;
+
+  }
+
+}
+
+/* Smaller phones */
+
+@media (max-width: 380px) {
+
+  .sa-nav {
+
+    padding-left: 11px;
+
+    padding-right: 11px;
+
+    gap: 10px;
+
+  }
+
+  .sa-brand-name {
+
+    font-size: 13px;
+
+  }
+
+  .sa-nav-actions > div:first-child > a,
+
+  .sa-nav-actions > div:first-child > span {
+
+    padding: 7px;
+
+    font-size: 9px;
+
+  }
+
+  .sa-nav-cta {
+
+    padding: 8px 9px;
+
+    font-size: 9px;
+
+  }
+
+}
+
+
+
